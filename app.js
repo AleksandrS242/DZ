@@ -8,7 +8,7 @@
 
 weatherMap = new Map([...weatherMap].map(el => el.reverse()));
 console.log(weatherMap);*/
-
+//Домашнее задание № 1
 let arr = [
     {id: 1, name: 'Вася'},
     {id: 2, name: 'Петя'},
